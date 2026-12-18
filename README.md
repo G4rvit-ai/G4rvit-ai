@@ -16,7 +16,7 @@
 
 I'm pursuing a B.Tech in Computer Science with a specialization in AI & ML. I enjoy working across backend development and machine learning—from building APIs and automation tools to experimenting with data and intelligent applications.
 
-- 🔭 Currently building **[ProcessX](https://github.com/G4rvit-ai/ProcessX)**, a Linux system-call behavior analyzer.
+- 🔭 Currently building **[Caspian](https://github.com/G4rvit-ai/Caspian_Assistant_Prototype.git)**, A desktop voice assistant.
 - 🌱 Currently learning **JavaScript** and strengthening my backend and AI/ML skills.
 - 🎙️ Exploring voice-driven interfaces with my **[Friday Assistant prototype](https://github.com/G4rvit-ai/Friday_Assistant_Prototype)**.
 - 📫 Email: **pantg8rvit@gmail.com**
